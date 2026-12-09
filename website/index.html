@@ -8,10 +8,9 @@
 <meta property="og:title" content="Rohan Sukhani, wedding film editor">
 <meta property="og:description" content="You shoot the wedding. I find the film inside it.">
 <meta property="og:image" content="img/rohan.jpg">
-<link rel="preconnect" href="https://api.fontshare.com">
-<link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600&amp;display=swap" rel="stylesheet">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400&amp;display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600&amp;family=Khand:wght@600;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 <script>document.documentElement.classList.add('js');</script>
 </head>
@@ -19,45 +18,55 @@
 
 <a class="skip" href="#main">Skip to the films</a>
 
-<header>
-  <p class="banner"><span class="container">Wedding film editor, based in India, editing for studios worldwide.</span></p>
-  <nav class="bar" aria-label="Main" data-bar>
-    <div class="container bar__inner">
-      <a class="wordmark" href="#top" aria-label="Rohan Sukhani, home">Rohan Sukhani</a>
-      <ul class="bar__links">
-        <li><a href="#films">Films</a></li>
-        <li><a href="#story">My story</a></li>
-        <li><a href="#process">How I work</a></li>
-      </ul>
-      <a class="textlink bar__mail" href="mailto:sukhanirohan@gmail.com">Email me</a>
-    </div>
+<header class="bar" data-bar>
+  <nav class="container bar__inner" aria-label="Main">
+    <a class="wordmark" href="#top" aria-label="Rohan Sukhani, home">Rohan Sukhani</a>
+    <ul class="bar__links">
+      <li><a href="#films">Films</a></li>
+      <li><a href="#story">Making of</a></li>
+      <li><a href="#process">The cut</a></li>
+    </ul>
+    <a class="btn bar__cta" href="mailto:sukhanirohan@gmail.com">Send footage</a>
   </nav>
 </header>
 
 <main id="main">
 
-  <section class="hero desk" id="top">
+  <section class="hero" id="top">
     <div class="container hero__grid">
       <div class="hero__text">
-        <h1>Hi, I’m Rohan.</h1>
-        <p class="lead">I edit wedding films for videographers and studios, wherever the wedding was.</p>
+        <h1>I turn shaadi footage into cinema.</h1>
+        <p class="hero__lead">A wedding film editor for videographers and studios, anywhere in the world.</p>
         <div class="actions">
-          <a class="btn btn--ink" href="mailto:sukhanirohan@gmail.com?subject=Footage%20for%20an%20edit">Send me your footage</a>
-          <a class="textlink" href="#films">Watch the films first</a>
+          <a class="btn" href="mailto:sukhanirohan@gmail.com?subject=Footage%20for%20an%20edit">Send me your footage</a>
+          <a class="textlink" href="#films">Watch the films</a>
         </div>
       </div>
-      <figure class="print stock">
-        <img src="img/rohan.jpg" width="700" height="1088" alt="Rohan in a navy bandhgala, leaning on a carved wooden cabinet beside a brass planter" fetchpriority="high">
+      <figure class="poster">
+        <div class="poster__duo">
+          <img src="img/rohan.jpg" width="700" height="1088" alt="Rohan in a navy bandhgala, leaning on a carved wooden cabinet beside a brass planter" fetchpriority="high">
+        </div>
         <figcaption>Yes, dressed for a wedding. Always.</figcaption>
       </figure>
     </div>
   </section>
 
-  <section class="films" id="films">
+  <div class="ticker" data-ticker>
+    <div class="ticker__track" aria-hidden="true">
+      <span>You shoot the wedding.</span><span>I find the film inside it.</span>
+      <span>You shoot the wedding.</span><span>I find the film inside it.</span>
+      <span>You shoot the wedding.</span><span>I find the film inside it.</span>
+      <span>You shoot the wedding.</span><span>I find the film inside it.</span>
+    </div>
+    <p class="visually-hidden">You shoot the wedding. I find the film inside it.</p>
+    <button class="ticker__pause" type="button" aria-pressed="false" data-ticker-toggle>Pause</button>
+  </div>
+
+  <section class="films" id="films" aria-labelledby="films-h">
     <div class="container">
-      <div class="head head--split">
-        <h2>Weddings, cut like cinema.</h2>
-        <p class="lead">You shoot the wedding. I find the film inside it.</p>
+      <div class="films__head">
+        <h2 id="films-h">Now showing.</h2>
+        <p>Three recent edits. Press play.</p>
       </div>
 
       <div class="case">
@@ -65,10 +74,9 @@
           <div class="film__frame"><iframe src="https://player.vimeo.com/video/1152303221?autopause=0&amp;dnt=1" title="Vanessa and Aaron, wedding film" loading="lazy" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe></div>
           <figcaption><span class="film__name">Vanessa &amp; Aaron</span> <a href="https://vimeo.com/1152303221">Watch on Vimeo</a></figcaption>
         </figure>
-
-        <blockquote class="letter stock">
-          <p class="letter__open">Your team’s cinematography and editing was OUT OF THIS WORLD.</p>
-          <p>I thought our wedding was an ahmaazing event, but you all made it into an Oscar winner, a lifetime of happiness in memories video. We cried, we laughed…</p>
+        <blockquote class="pull">
+          <p class="pull__big">“Out of this world.”</p>
+          <p>“You all made it into an Oscar winner, a lifetime of happiness in memories video. We cried, we laughed…”</p>
           <footer>Vanessa &amp; Aaron, after seeing their film</footer>
         </blockquote>
       </div>
@@ -86,66 +94,67 @@
     </div>
   </section>
 
-  <section class="story" id="story">
+  <section class="story" id="story" aria-labelledby="story-h">
     <div class="container">
-      <div class="head">
-        <h2>Every good film has a few drafts.</h2>
-        <p class="lead">So did I. From an engineering degree to the edit suite.</p>
+      <div class="story__head">
+        <h2 id="story-h">The making of Rohan.</h2>
+        <p>Every good film has a few drafts. So did I.</p>
       </div>
-      <ol class="drafts">
-        <li class="draft stock">
-          <span class="draft__v fig">v1</span>
-          <h3>Software engineer</h3>
-          <p>A degree in it. Zero love for code.</p>
-          <span class="mark">Rejected</span>
+      <ol class="takes">
+        <li class="take" data-reveal>
+          <span class="take__v">v1</span>
+          <h3 class="take__role"><s>Software engineer</s></h3>
+          <p class="take__note">A degree in it. Zero love for code. <span class="take__verdict">Rejected</span></p>
         </li>
-        <li class="draft stock">
-          <span class="draft__v fig">v2</span>
-          <h3>Travel blogger</h3>
-          <p>Three posts. Writing wasn’t it.</p>
-          <span class="mark">Scrapped</span>
+        <li class="take" data-reveal style="--i: 1">
+          <span class="take__v">v2</span>
+          <h3 class="take__role"><s>Travel blogger</s></h3>
+          <p class="take__note">Three posts. Writing wasn’t it. <span class="take__verdict">Scrapped</span></p>
         </li>
-        <li class="draft stock">
-          <span class="draft__v fig">v3</span>
-          <h3>Travel filmmaker</h3>
-          <p>Shot on a phone. One video went around campus. <a href="https://youtu.be/KJ2DqVuF-2w">Watch it</a></p>
-          <span class="mark">Promising</span>
+        <li class="take" data-reveal style="--i: 2">
+          <span class="take__v">v3</span>
+          <h3 class="take__role"><s>Travel filmmaker</s></h3>
+          <p class="take__note">Shot on a phone. One video went around campus. <a href="https://youtu.be/KJ2DqVuF-2w">Watch it</a> <span class="take__verdict">Promising</span></p>
         </li>
-        <li class="draft stock">
-          <span class="draft__v fig">v4</span>
-          <h3>Freelance editor</h3>
-          <p>Lockdown. Learned to edit properly, in every niche.</p>
-          <span class="mark">Getting there</span>
+        <li class="take" data-reveal style="--i: 3">
+          <span class="take__v">v4</span>
+          <h3 class="take__role"><s>Freelance editor</s></h3>
+          <p class="take__note">Lockdown. Learned to edit properly, in every niche. <span class="take__verdict">Getting there</span></p>
         </li>
-        <li class="draft draft--final stock">
-          <span class="draft__v fig">final</span>
-          <h3>Wedding film editor</h3>
-          <p>Where the edit matters most. Never went back.</p>
-          <span class="stamp" aria-label="Approved"><svg viewBox="0 0 150 46" aria-hidden="true"><text x="4" y="36" filter="url(#press)">Approved</text></svg></span>
+        <li class="take take--final" data-reveal style="--i: 4">
+          <span class="take__v">Final</span>
+          <h3 class="take__role">Wedding film editor</h3>
+          <p class="take__note">Where the edit matters most. Never went back. <span class="take__verdict">Approved</span></p>
         </li>
       </ol>
     </div>
   </section>
 
-  <section class="process board" id="process">
-    <div class="container process__grid">
-      <div class="head process__head">
-        <h2>You shoot. I take it from there.</h2>
+  <section class="cut" id="process" aria-labelledby="cut-h">
+    <div class="container">
+      <div class="cut__head">
+        <h2 id="cut-h">You shoot. I take it from there.</h2>
+        <p>Every wedding goes through the same five passes.</p>
       </div>
-      <ol class="passes">
-        <li><h3>Ingest</h3><p>Drive or Dropbox. I back it up and sync every camera.</p></li>
-        <li><h3>Find the story</h3><p>I watch everything to find the line the film is built on.</p></li>
-        <li><h3>Rough cut</h3><p>Structure and pace first. If it works rough, it works.</p></li>
-        <li><h3>Colour and sound</h3><p>Where a film becomes a feeling.</p></li>
-        <li><h3>Delivery</h3><p>You send notes. I refine it until it’s ready.</p></li>
-      </ol>
+      <div class="timeline" role="group" aria-label="The edit timeline, five passes on the main track">
+        <div class="track track--side" aria-hidden="true"><span class="track__name">V2</span><span class="clip">B-roll</span><span class="clip">Haldi</span><span class="clip">Pheras</span></div>
+        <ol class="track track--main">
+          <li class="clip"><b>Ingest</b><span>Drive or Dropbox. I back it up and sync every camera.</span></li>
+          <li class="clip"><b>Find the story</b><span>I watch everything for the line the film is built on.</span></li>
+          <li class="clip"><b>Rough cut</b><span>Structure and pace first. If it works rough, it works.</span></li>
+          <li class="clip"><b>Colour and sound</b><span>Where a film becomes a feeling.</span></li>
+          <li class="clip"><b>Delivery</b><span>You send notes. I refine it until it’s ready.</span></li>
+        </ol>
+        <div class="track track--side" aria-hidden="true"><span class="track__name">A1</span><span class="clip clip--audio">Score</span></div>
+        <div class="track track--side" aria-hidden="true"><span class="track__name">A2</span><span class="clip clip--audio">Vows</span><span class="clip clip--audio">Speech</span></div>
+      </div>
     </div>
   </section>
 
   <section class="off" aria-labelledby="off-h">
-    <div class="container">
+    <div class="container off__grid">
       <h2 id="off-h">Between renders.</h2>
-      <dl class="off__grid">
+      <dl class="off__list">
         <div>
           <dt>On repeat</dt>
           <dd class="off__big">Hans Zimmer</dd>
@@ -166,53 +175,43 @@
   </section>
 
   <section class="credits" aria-labelledby="credits-h">
-    <div class="container credits__grid">
+    <div class="container">
       <h2 id="credits-h">Trusted by studios and brands.</h2>
-      <div class="credits__col">
-        <h3>Wedding films for</h3>
-        <ul><li>Cinemedia</li><li>P Taufiq Photography</li><li>White Feather Films</li><li>Andy Shah</li></ul>
-      </div>
-      <div class="credits__col">
-        <h3>Brand films for</h3>
-        <ul class="credits__brands"><li>Tata</li><li>Škoda</li><li>Air India</li><li>Suzuki</li><li>ITC Hotels</li><li>Nivea</li><li>FIFA</li><li class="credits__more">and many more</li></ul>
-      </div>
+      <dl class="roll">
+        <div>
+          <dt>Wedding films for</dt>
+          <dd>Cinemedia</dd><dd>P Taufiq Photography</dd><dd>White Feather Films</dd><dd>Andy Shah</dd>
+        </div>
+        <div>
+          <dt>Brand films for</dt>
+          <dd>Tata</dd><dd>Škoda</dd><dd>Air India</dd><dd>Suzuki</dd><dd>ITC Hotels</dd><dd>Nivea</dd><dd>FIFA</dd><dd class="roll__more">and many more</dd>
+        </div>
+      </dl>
     </div>
   </section>
 
-  <section class="contact desk" id="contact" aria-labelledby="contact-h">
+  <section class="contact" id="contact" aria-labelledby="contact-h">
     <div class="container contact__grid">
-      <div class="head">
+      <div class="contact__head">
         <h2 id="contact-h">Got footage waiting for an editor?</h2>
-        <p class="lead">Tell me about your next wedding and how you like to work.</p>
+        <p>Tell me about your next wedding and how you like to work.</p>
       </div>
-      <dl class="reach stock">
-        <div><dt>Email</dt><dd><a href="mailto:sukhanirohan@gmail.com">sukhanirohan@gmail.com</a></dd></div>
-        <div><dt>WhatsApp</dt><dd><a href="https://wa.me/919673359010">+91 96733 59010</a></dd></div>
-        <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/rohan_sukhani">@rohan_sukhani</a></dd></div>
+      <dl class="reach">
+        <div><dt>Footage, briefs, deadlines</dt><dd><a href="mailto:sukhanirohan@gmail.com">sukhanirohan@gmail.com</a></dd></div>
+        <div><dt>Quick question, on WhatsApp</dt><dd><a href="https://wa.me/919673359010">+91 96733 59010</a></dd></div>
+        <div><dt>Stalk the work, on Instagram</dt><dd><a href="https://www.instagram.com/rohan_sukhani">@rohan_sukhani</a></dd></div>
       </dl>
     </div>
   </section>
 
 </main>
 
-<footer class="sign">
-  <div class="container sign__inner">
-    <p class="sign__off">Talk soon,<br><span>Rohan</span></p>
-    <p class="sign__small">Rohan Sukhani, wedding film editor. India, for weddings anywhere. © 2026</p>
+<footer class="end">
+  <div class="container end__inner">
+    <p class="end__mark">A Rohan Sukhani cut.</p>
+    <p class="end__small">Wedding film editor. Based in India, available globally. © 2026</p>
   </div>
 </footer>
-
-<svg class="defs" width="0" height="0" aria-hidden="true" focusable="false">
-  <filter id="press" x="-5%" y="-20%" width="110%" height="140%">
-    <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="4" result="n"/>
-    <feComponentTransfer in="n" result="mask"><feFuncA type="discrete" tableValues="0 1 1 1 1 1 0.6 1"/></feComponentTransfer>
-    <feComposite in="SourceGraphic" in2="mask" operator="in" result="ink"/>
-    <feOffset in="SourceAlpha" dx="0.6" dy="0.9" result="off"/>
-    <feComposite in="off" in2="SourceAlpha" operator="out" result="wall"/>
-    <feFlood flood-color="currentColor" flood-opacity="0.35"/><feComposite in2="wall" operator="in" result="shade"/>
-    <feMerge><feMergeNode in="ink"/><feMergeNode in="shade"/></feMerge>
-  </filter>
-</svg>
 
 <script>
 (() => {
@@ -224,11 +223,23 @@
     requestAnimationFrame(() => {
       const y = window.scrollY;
       bar.classList.toggle('is-tucked', y > last && y > 240 && !bar.contains(document.activeElement));
-      bar.classList.toggle('is-stuck', y > 40);
       last = y; ticking = false;
     });
   }, { passive: true });
   bar.addEventListener('focusin', () => bar.classList.remove('is-tucked'));
+
+  const ticker = document.querySelector('[data-ticker]');
+  const toggle = ticker.querySelector('[data-ticker-toggle]');
+  toggle.addEventListener('click', () => {
+    const paused = ticker.classList.toggle('is-paused');
+    toggle.setAttribute('aria-pressed', String(paused));
+    toggle.textContent = paused ? 'Play' : 'Pause';
+  });
+  const seen = new IntersectionObserver((es) => es.forEach((e) => ticker.classList.toggle('is-offscreen', !e.isIntersecting)));
+  seen.observe(ticker);
+
+  const reveal = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('is-in'); reveal.unobserve(e.target); } }), { rootMargin: '0px 0px -15% 0px' });
+  document.querySelectorAll('[data-reveal]').forEach((el) => reveal.observe(el));
 })();
 </script>
 </body>
